@@ -262,8 +262,9 @@ export default function Home() {
             </p>
             <p>
               I contribute across the full product lifecycle from early-stage
-              ideation and architecture to designing data models and shipping
-              well-structured, production-ready features.
+              ideation and architecture to designing data models and backend
+              architecture with Supabase, and shipping well-structured,
+              production-ready features.
             </p>
           </div>
           <GooMerge
@@ -378,7 +379,7 @@ export default function Home() {
             buttonText={"Get"}
           />
 
-          <p className="text-gray-400 text-xs font-mono">2024 - 2025</p>
+          <p className="text-gray-400 text-xs font-mono">2025</p>
 
           <Landers />
 
@@ -426,7 +427,7 @@ export default function Home() {
             }
             buttonText={"Get"}
           />
-          <p className="text-gray-400 text-xs font-mono">2024 - 2025</p>
+          <p className="text-gray-400 text-xs font-mono">2025</p>
 
           <Landers />
 
