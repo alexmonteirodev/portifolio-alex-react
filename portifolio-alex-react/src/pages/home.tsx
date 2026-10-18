@@ -256,7 +256,7 @@ export default function Home() {
           </div>
           <div className="flex flex-col gap-4 font-sans text-lg md:text-2xl leading-8 md:leading-10 text-gray-800 font-normal not-italic pb-3.5">
             <p>
-              I'm a Fullstack Developer with a strong focus on React and React
+              I'm a Frontend Developer with a strong focus on React and React
               Native, building applications from concept to production across
               web and mobile.
             </p>
