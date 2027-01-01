@@ -342,19 +342,6 @@ export default function Home() {
           </div>
           <LinkCase link="/spinup" route={true} />
         </section>
-        {/* section - how I work */}
-        <section className="flex flex-col gap-4 w-full">
-          <h2 className="text-2xl font-bold">How I work</h2>
-          <ul className="flex flex-col gap-3 list-disc pl-5 font-sans text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
-            <li>Start from the problem and decide what is worth building.</li>
-            <li>Design the data model and the user flow before the code.</li>
-            <li>Build with AI agents, and review the code before it ships.</li>
-            <li>
-              Ship to production and the stores, then look at the metrics.
-            </li>
-          </ul>
-        </section>
-
         <p className="text-gray-300 text-sm pb-5 font-normal">
           Last updated: January 1, 2027
         </p>
