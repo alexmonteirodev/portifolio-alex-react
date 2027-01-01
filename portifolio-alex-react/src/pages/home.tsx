@@ -1,29 +1,24 @@
 import mimoIcon from "../assets/svg/mimo-icon.svg";
 import lumioIcon from "../assets/svg/lumio-icon.svg";
-import movaIcon from "../assets/svg/mova-icon.svg";
+import movaIcon from "../assets/imgs/mova/mova-logo.png";
 import spinupIcon from "../assets/svg/spinup-logo.png";
 import alex from "../assets/imgs/landers/alex.png";
 import avatar from "../assets/imgs/perfilImgCv.jpeg";
-import htmlIcon from "../assets/svg/stacks/html5.svg";
-import cssIcon from "../assets/svg/stacks/css3.svg";
-import jsIcon from "../assets/svg/stacks/javascript.svg";
 import tsIcon from "../assets/svg/stacks/typescript.svg";
 import playwright from "../assets/svg/stacks/playwright.svg";
 import reactIcon from "../assets/svg/stacks/react.svg";
 import nextIcon from "../assets/svg/stacks/nextjs.svg";
 import tailwindIcon from "../assets/svg/stacks/tailwindcss.svg";
 import supabaseIcon from "../assets/svg/stacks/supabase.svg";
-import gitIcon from "../assets/svg/stacks/git.svg";
 import expoIcon from "../assets/svg/stacks/expo.svg";
-import viteIcon from "../assets/svg/stacks/vitejs.svg";
-import zustand from "../assets/svg/stacks/zustand.svg";
-import tanstack from "../assets/svg/stacks/tanstack.svg";
 import claude from "../assets/svg/stacks/claude.svg";
-import figma from "../assets/svg/stacks/figma.svg";
-import resend from "../assets/svg/stacks/resend.svg";
+import git from "../assets/svg/stacks/git-icon.svg";
+import posthog from "../assets/svg/stacks/posthog.svg";
 import stripe from "../assets/svg/stacks/stripe.svg";
 import maestro from "../assets/svg/stacks/maestro.svg";
-import jest from "../assets/svg/stacks/jest.svg";
+import revenuecat from "../assets/svg/stacks/revenuecat.svg";
+import appStore from "../assets/svg/stacks/app-store.svg";
+import googlePlay from "../assets/svg/stacks/google-play.svg";
 import wppIcon from "../assets/svg/send-plane-fill.svg";
 import mimo1 from "../assets/imgs/mimo/mimo1.png";
 import mimo2 from "../assets/imgs/mimo/mimo2.png";
@@ -37,200 +32,32 @@ import lumio3 from "../assets/imgs/lumio/lumio3.png";
 import lumio4 from "../assets/imgs/lumio/lumio4.png";
 import lumio5 from "../assets/imgs/lumio/lumio5.png";
 import lumio6 from "../assets/imgs/lumio/lumio6.png";
-import movamob1 from "../assets/imgs/mova/mova-mob-1.png";
-import movamob2 from "../assets/imgs/mova/mova-mob-2.png";
-import movamob3 from "../assets/imgs/mova/mova-mob-3.png";
-import movaweb2 from "../assets/imgs/mova/macbook-mova-2.png";
+import movamob1 from "../assets/imgs/mova/mova-app-home.png";
+import movamob2 from "../assets/imgs/mova/mova-app-workout.png";
+import movamob3 from "../assets/imgs/mova/mova-app-profile.png";
 import spinup1 from "../assets/imgs/spinup/spinup1.png";
 import spinup2 from "../assets/imgs/spinup/spinup2.png";
 import spinup3 from "../assets/imgs/spinup/spinup3.png";
 import ImgCircle from "../components/imgCircle";
-import Stack from "../components/stack";
+import StackCubes from "../components/StackCubes";
 import LinkCase from "../components/linkCase";
+import HoverPreview from "../components/HoverPreview";
+import linkedinIcon from "../assets/svg/linkedin.svg";
+import githubIcon from "../assets/svg/github.svg";
+import instagramIcon from "../assets/svg/instagram.svg";
 import GooMerge from "../components/GooMerge";
 import Landers from "../components/Landers";
 import AppTitle from "../components/appTitle";
 import MockupGroup from "../components/MockupGroup";
+import Stats from "../components/Stats";
 
+// StackCubes fills 4 columns, so each line below is one row and
+// each column (web, mobile, workflow, product) stays on the same cube.
 const stacks = [
-  {
-    img: htmlIcon,
-    title: "Html",
-  },
-  {
-    img: cssIcon,
-    title: "Css",
-  },
-  {
-    img: jsIcon,
-    title: "JavaScript",
-  },
-  {
-    img: tsIcon,
-    title: "TypeScript",
-  },
-  {
-    img: reactIcon,
-    title: "React",
-  },
-  {
-    img: viteIcon,
-    title: "Vite",
-  },
-  {
-    img: nextIcon,
-    title: "Next.js",
-  },
-  {
-    img: tailwindIcon,
-    title: "Tailwind",
-  },
-
-  {
-    img: reactIcon,
-    title: "React Native",
-  },
-  {
-    img: expoIcon,
-    title: "Expo",
-  },
-  {
-    img: tailwindIcon,
-    title: "Nativewind",
-  },
-  {
-    img: zustand,
-    title: "Zustand",
-  },
-  {
-    img: tanstack,
-    title: "Tanstack",
-  },
-  {
-    img: playwright,
-    title: "Playwright",
-  },
-  {
-    img: maestro,
-    title: "Maestro",
-  },
-  {
-    img: jest,
-    title: "Jest",
-  },
-  {
-    img: supabaseIcon,
-    title: "Supabase",
-  },
-  {
-    img: gitIcon,
-    title: "Git",
-  },
-  {
-    img: claude,
-    title: "Claude",
-  },
-  {
-    img: resend,
-    title: "Resend SMTP",
-  },
-  {
-    img: stripe,
-    title: "Stripe",
-  },
-  {
-    img: figma,
-    title: "Figma",
-  },
-  // duplicado
-  {
-    img: htmlIcon,
-    title: "Html",
-  },
-  {
-    img: cssIcon,
-    title: "Css",
-  },
-  {
-    img: jsIcon,
-    title: "JavaScript",
-  },
-  {
-    img: tsIcon,
-    title: "TypeScript",
-  },
-  {
-    img: reactIcon,
-    title: "React",
-  },
-  {
-    img: viteIcon,
-    title: "Vite",
-  },
-  {
-    img: nextIcon,
-    title: "Next.js",
-  },
-  {
-    img: tailwindIcon,
-    title: "Tailwind",
-  },
-  {
-    img: reactIcon,
-    title: "React Native",
-  },
-  {
-    img: expoIcon,
-    title: "Expo",
-  },
-  {
-    img: tailwindIcon,
-    title: "Nativewind",
-  },
-  {
-    img: zustand,
-    title: "Zustand",
-  },
-  {
-    img: tanstack,
-    title: "Tanstack",
-  },
-  {
-    img: playwright,
-    title: "Playwright",
-  },
-  {
-    img: maestro,
-    title: "Maestro",
-  },
-  {
-    img: jest,
-    title: "Jest",
-  },
-  {
-    img: supabaseIcon,
-    title: "Supabase",
-  },
-  {
-    img: gitIcon,
-    title: "Git",
-  },
-  {
-    img: claude,
-    title: "Claude",
-  },
-  {
-    img: resend,
-    title: "Resend SMTP",
-  },
-  {
-    img: stripe,
-    title: "Stripe",
-  },
-  {
-    img: figma,
-    title: "Figma",
-  },
+  { img: tsIcon, title: "TypeScript" }, { img: reactIcon, title: "React Native" }, { img: claude, title: "Claude Code" }, { img: supabaseIcon, title: "Supabase" },
+  { img: reactIcon, title: "React" }, { img: expoIcon, title: "Expo" }, { img: git, title: "Git" }, { img: stripe, title: "Stripe" },
+  { img: nextIcon, title: "Next.js" }, { img: appStore, title: "App Store" }, { img: playwright, title: "Playwright" }, { img: revenuecat, title: "RevenueCat" },
+  { img: tailwindIcon, title: "Tailwind" }, { img: googlePlay, title: "Google Play" }, { img: maestro, title: "Maestro" }, { img: posthog, title: "PostHog" },
 ];
 
 export default function Home() {
@@ -238,7 +65,7 @@ export default function Home() {
     <>
       <div className="flex flex-col items-center gap-20 px-6 md:px-16 lg:px-32 xl:px-64 max-w-6xl mx-auto bg-white ">
         {/* section 1 - apresentation */}
-        <section className="flex flex-col gap-4 h-[88vh] pt-10 justify-center">
+        <section className="flex flex-col gap-4 min-h-[88vh] pt-10 justify-center">
           <div className="flex flex-row gap-3 items-center ">
             <div className="relative">
               <ImgCircle img={avatar} alt="Avatar" size="large" />
@@ -250,21 +77,18 @@ export default function Home() {
                 Hey, I'm Alex. 🌱
               </h1>
               <p className="text-gray-400 text-sm pt-1 pl-0.5 font-normal">
-                Madrid, Spain
+                Madrid, Spain · Open to remote
               </p>
             </div>
           </div>
           <div className="flex flex-col gap-4 font-sans text-lg md:text-2xl leading-8 md:leading-10 text-gray-800 font-normal not-italic pb-3.5">
+            <h2 className="font-bold">Product Engineer: web, mobile and AI</h2>
+            <p>I build web and mobile products end to end.</p>
             <p>
-              I'm a Frontend Developer with a strong focus on React and React
-              Native, building applications from concept to production across
-              web and mobile.
-            </p>
-            <p>
-              I contribute across the full product lifecycle from early-stage
-              ideation and architecture to designing data models and backend
-              architecture with Supabase, and shipping well-structured,
-              production-ready features.
+              AI changed the cost of writing software, not the cost of getting
+              it wrong. So I use agents for speed and stay deliberate about the
+              rest: what is worth building, what it costs to run and where it
+              can fail. That is how I ship today.
             </p>
           </div>
           <GooMerge
@@ -281,42 +105,49 @@ export default function Home() {
 
         <section className="flex flex-col gap-4 w-full">
           <p className="text-gray-400 text-sm font-normal">Tools & Stacks</p>
-          <div className="relative overflow-hidden w-full py-2 bg-gray-100/60">
-            {/* Fade esquerdo */}
-            <div className="absolute left-0 top-0 bottom-0 w-16 bg-linear-to-r from-white to-transparent z-10 pointer-events-none"></div>
+          <StackCubes items={stacks} />
+        </section>
 
-            {/* Fade direito */}
-            <div className="absolute right-0 top-0 bottom-0 w-16 bg-linear-to-l from-white to-transparent z-10 pointer-events-none"></div>
-
-            <div className="overflow-hidden w-full py-2 relative">
-              <div className="flex w-max animate-marquee">
-                {[...stacks, ...stacks].map((stack, i) => (
-                  <Stack key={i} img={stack.img} title={stack.title} />
-                ))}
-              </div>
-            </div>
-          </div>
-          <LinkCase
-            title={"Linkedin"}
-            link={"https://www.linkedin.com/in/alexmonteiro-dev/"}
-            text={"Check my last updates on"}
-            // img={linkedinIcon}
-            // bg={true}
-          />
-          <LinkCase
-            title={"GitHub"}
-            link={"https://github.com/alexmonteirodev"}
-            text={"The greener the better"}
-            // img={githubIcon}
-          />
-          <LinkCase
-            title={"@odevgringo"}
-            link={
-              "https://www.instagram.com/odevgringo?igsh=MXNwZTh6ajBldXcxNQ%3D%3D&utm_source=qr"
-            }
-            text={"You can see more about me on my instagram"}
-            // img={instagramIcon}
-          />
+        <section className="flex flex-col gap-4 w-full">
+          <HoverPreview
+            icon={linkedinIcon}
+            name="LinkedIn"
+            handle="in/alexmonteiro-dev"
+          >
+            <LinkCase
+              title={"Linkedin"}
+              link={"https://www.linkedin.com/in/alexmonteiro-dev/"}
+              text={"Check my last updates on"}
+              // img={linkedinIcon}
+              // bg={true}
+            />
+          </HoverPreview>
+          <HoverPreview
+            icon={githubIcon}
+            name="GitHub"
+            handle="@alexmonteirodev"
+          >
+            <LinkCase
+              title={"GitHub"}
+              link={"https://github.com/alexmonteirodev"}
+              text={"The greener the better"}
+              // img={githubIcon}
+            />
+          </HoverPreview>
+          <HoverPreview
+            icon={instagramIcon}
+            name="Instagram"
+            handle="@odevgringo"
+          >
+            <LinkCase
+              title={"@odevgringo"}
+              link={
+                "https://www.instagram.com/odevgringo?igsh=MXNwZTh6ajBldXcxNQ%3D%3D&utm_source=qr"
+              }
+              text={"You can see more about me on my instagram"}
+              // img={instagramIcon}
+            />
+          </HoverPreview>
         </section>
 
         {/* section 1 - Mova */}
@@ -340,34 +171,82 @@ export default function Home() {
 
           <div className="flex flex-col gap-4 font-sans text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
             <p>
-              A B2B/B2C SaaS platform developed to transform personal trainer
-              management through a complete and integrated fitness ecosystem.
-            </p>
-            <p>
-              The software offers a professional web panel with an intelligent
-              dashboard, student management, workout creation, exercise library,
-              and a notification system for the personal trainer.
-            </p>
-            <div className="flex flex-col items-center justify-center gap-2">
-              <img className="w-1/1 h-auto" src={movaweb2} alt={"teste"} />
-              {/* <img className="w-1/1 h-auto" src={movaweb1} alt={"teste"} /> */}
-            </div>
-            <p>
-              For students, the platform features a connected mobile app that
-              provides workout tracking, progress monitoring, and a personalized
-              experience.
+              Mova IA is an AI fitness app that builds your training plan from
+              your goals, restrictions and equipment, using a curated exercise
+              library. Body photos add an extra layer.
             </p>
             <MockupGroup img1={movamob1} img2={movamob2} img3={movamob3} />
-            <p>
-              The goal is to centralize all operations and communications into a
-              single modern, scalable, performance oriented solution.
-            </p>
+            <Stats
+              items={[
+                { value: "3,800+", label: "downloads" },
+                { value: "328", label: "paying subscribers" },
+                { value: "17x", label: "faster home screen query" },
+              ]}
+              note="Launched on November 13, 2026. Numbers as of January 1, 2027."
+            />
 
-            <LinkCase title={"Go to mova web"} link={"https://movaclub.app/"} />
+            <LinkCase link="/mova" route={true} />
           </div>
         </section>
 
-        {/* section 2 - mimo */}
+        {/* section 2 - lumio */}
+        <section className="flex flex-col gap-4">
+          <AppTitle
+            img={lumioIcon}
+            alt="lumioIcon"
+            name={"Lumio"}
+            link={
+              "https://apps.apple.com/us/app/lumio-bible-devotionals/id6755790168"
+            }
+            buttonText={"Get"}
+          />
+          <p className="text-gray-400 text-xs font-mono">2025</p>
+
+          <Landers />
+
+          <div className="flex flex-col gap-4 font-sans  text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
+            <p>
+              Lumio is a daily devotional app designed to help users connect
+              with God through their emotions. By selecting their current mood,
+              users receive personalized Bible verses and chapters that resonate
+              with how they feel, creating a bridge between emotions and faith.
+            </p>
+            <MockupGroup img1={lumio1} img2={lumio2} img3={lumio3} />
+            {/* <img
+              className="rounded-xs"
+              src={lumioFirstPageApple}
+              alt={"mimoImgs"}
+            /> */}
+            <p>
+              The app also allows users to write personal reflections, track
+              their devotional history, and maintain consistency through a
+              weekly streak system.
+            </p>
+            <p>
+              Lumio combines emotional UX, personalization, and engagement
+              mechanics to create a meaningful and consistent spiritual
+              experience.
+            </p>
+            <MockupGroup img1={lumio4} img2={lumio5} img3={lumio6} />
+            <Stats
+              items={[
+                { value: "21 days", label: "from zero to the App Store" },
+                { value: "2", label: "people building it" },
+              ]}
+              note="Built by my partner and me in our own hackathon."
+            />
+
+            {/* <img
+              className="rounded-xs w-full max-w-2xl"
+              src={lumioSecondPageApple}
+              alt={"mimoImgs"}
+            /> */}
+          </div>
+
+          {/* <LinkCase link="https://apps.apple.com/us/app/lumio-bible-devotionals/id6755790168" /> */}
+        </section>
+
+        {/* section 3 - mimo */}
         <section className="flex flex-col gap-4">
           <AppTitle
             img={mimoIcon}
@@ -416,56 +295,6 @@ export default function Home() {
           {/* <LinkCase /> */}
         </section>
 
-        {/* section 3 - lumio */}
-        <section className="flex flex-col gap-4">
-          <AppTitle
-            img={lumioIcon}
-            alt="lumioIcon"
-            name={"Lumio"}
-            link={
-              "https://apps.apple.com/us/app/lumio-bible-devotionals/id6755790168"
-            }
-            buttonText={"Get"}
-          />
-          <p className="text-gray-400 text-xs font-mono">2025</p>
-
-          <Landers />
-
-          <div className="flex flex-col gap-4 font-sans  text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
-            <p>
-              Lumio is a daily devotional app designed to help users connect
-              with God through their emotions. By selecting their current mood,
-              users receive personalized Bible verses and chapters that resonate
-              with how they feel, creating a bridge between emotions and faith.
-            </p>
-            <MockupGroup img1={lumio1} img2={lumio2} img3={lumio3} />
-            {/* <img
-              className="rounded-xs"
-              src={lumioFirstPageApple}
-              alt={"mimoImgs"}
-            /> */}
-            <p>
-              The app also allows users to write personal reflections, track
-              their devotional history, and maintain consistency through a
-              weekly streak system.
-            </p>
-            <p>
-              Lumio combines emotional UX, personalization, and engagement
-              mechanics to create a meaningful and consistent spiritual
-              experience.
-            </p>
-            <MockupGroup img1={lumio4} img2={lumio5} img3={lumio6} />
-
-            {/* <img
-              className="rounded-xs w-full max-w-2xl"
-              src={lumioSecondPageApple}
-              alt={"mimoImgs"}
-            /> */}
-          </div>
-
-          {/* <LinkCase link="https://apps.apple.com/us/app/lumio-bible-devotionals/id6755790168" /> */}
-        </section>
-
         {/* section 4 - spinUp */}
         <section className="flex flex-col gap-4">
           <AppTitle
@@ -484,7 +313,7 @@ export default function Home() {
 
           <div className="flex flex-col gap-4 font-sans  text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
             <p>
-              I've worked on a company who operates with rotating shifts, and I
+              I worked at a company that operates with rotating shifts, and I
               noticed that the internal system didn’t provide a clear overview
               of employee schedules. This lack of visibility created friction in
               team organization and generated frequent complaints.
@@ -513,8 +342,21 @@ export default function Home() {
           </div>
           <LinkCase link="/spinup" route={true} />
         </section>
+        {/* section - how I work */}
+        <section className="flex flex-col gap-4 w-full">
+          <h2 className="text-2xl font-bold">How I work</h2>
+          <ul className="flex flex-col gap-3 list-disc pl-5 font-sans text-gray-800 font-normal text-lg md:text-2xl leading-8 md:leading-10 not-italic">
+            <li>Start from the problem and decide what is worth building.</li>
+            <li>Design the data model and the user flow before the code.</li>
+            <li>Build with AI agents, and review the code before it ships.</li>
+            <li>
+              Ship to production and the stores, then look at the metrics.
+            </li>
+          </ul>
+        </section>
+
         <p className="text-gray-300 text-sm pb-5 font-normal">
-          Last updated: May 29, 2026
+          Last updated: January 1, 2027
         </p>
       </div>
     </>
